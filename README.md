@@ -1,4 +1,4 @@
-# AIPRNet-Research / dsh
+# AIPRnet-Research-dsh
 
 > 隐写域隐私保护图像复原（Privacy-Preserving Image Restoration in Steganographic Domain）研究仓库
 > 目标：在 AIRPNet（TPAMI 2026）基础上做出可投 TPAMI 的后续工作
