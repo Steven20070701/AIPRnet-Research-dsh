@@ -1,0 +1,9 @@
+{
+  "before_mean": 20.45,
+  "after_mean": 18.51,
+  "delta_restore": -1.94,
+  "kendall_before_after": 0.336,
+  "trial16_on_after_using_before": 19.9,
+  "trial16_oracle_after": 21.09,
+  "random_after": 18.51
+}

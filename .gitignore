@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+_local/
+*.log
+.DS_Store
+Thumbs.db
+# 大文件 / 可再生的缓存
+**/out/div2k_crops.pt
+**/out/*.tmp

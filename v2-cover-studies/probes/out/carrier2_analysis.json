@@ -1,0 +1,141 @@
+{
+  "n_secret": 30,
+  "n_cover": 240,
+  "mean": 29.59,
+  "std": 2.18,
+  "decomposition": {
+    "secret": 0.633,
+    "cover": 0.32,
+    "interaction": 0.048
+  },
+  "correlations": [
+    {
+      "feat": "HH_energy",
+      "spearman": -0.381,
+      "kendall": -0.502
+    },
+    {
+      "feat": "edge",
+      "spearman": -0.358,
+      "kendall": -0.461
+    },
+    {
+      "feat": "std",
+      "spearman": -0.303,
+      "kendall": -0.381
+    },
+    {
+      "feat": "LL_corr",
+      "spearman": 0.106,
+      "kendall": 0.376
+    },
+    {
+      "feat": "mid_corr",
+      "spearman": 0.115,
+      "kendall": 0.337
+    },
+    {
+      "feat": "LL_dist",
+      "spearman": -0.101,
+      "kendall": -0.17
+    },
+    {
+      "feat": "mid_energy",
+      "spearman": 0.044,
+      "kendall": 0.087
+    },
+    {
+      "feat": "bright_diff",
+      "spearman": 0.243,
+      "kendall": 0.043
+    },
+    {
+      "feat": "color_dist",
+      "spearman": 0.207,
+      "kendall": 0.02
+    },
+    {
+      "feat": "hf_ratio",
+      "spearman": -0.002,
+      "kendall": 0.019
+    }
+  ],
+  "strategies": {
+    "random": 29.59,
+    "min_HH": 29.92,
+    "min_edge": 29.76,
+    "min_midE": 27.31,
+    "max_midE": 29.92,
+    "min_LLdist": 30.29,
+    "max_LLcorr": 29.92,
+    "max_std": 29.81,
+    "min_std": 27.31,
+    "min_color": 29.83,
+    "min_hfratio": 29.65,
+    "global_best_LOO": 31.37
+  },
+  "pool_curve": [
+    {
+      "k": 1,
+      "pool+HH": 31.37,
+      "pool_oracle": 31.37
+    },
+    {
+      "k": 2,
+      "pool+HH": 31.51,
+      "pool_oracle": 31.6
+    },
+    {
+      "k": 4,
+      "pool+HH": 31.51,
+      "pool_oracle": 31.74
+    },
+    {
+      "k": 8,
+      "pool+HH": 31.47,
+      "pool_oracle": 31.77
+    },
+    {
+      "k": 16,
+      "pool+HH": 31.33,
+      "pool_oracle": 31.8
+    },
+    {
+      "k": 32,
+      "pool+HH": 30.9,
+      "pool_oracle": 31.87
+    }
+  ],
+  "random_curve": [
+    {
+      "k": 1,
+      "best_of_k_random": 29.57
+    },
+    {
+      "k": 2,
+      "best_of_k_random": 30.27
+    },
+    {
+      "k": 4,
+      "best_of_k_random": 30.76
+    },
+    {
+      "k": 8,
+      "best_of_k_random": 31.14
+    },
+    {
+      "k": 16,
+      "best_of_k_random": 31.41
+    },
+    {
+      "k": 32,
+      "best_of_k_random": 31.56
+    }
+  ],
+  "kendall_between_secrets": 0.742,
+  "linear_r2": 0.248,
+  "linear_top1": 29.6,
+  "mlp_r2": 0.541,
+  "mlp_top1": 30.34,
+  "oracle_top1": 31.88
+}

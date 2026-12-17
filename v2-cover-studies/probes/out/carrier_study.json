@@ -1,0 +1,41 @@
+{
+  "mean_psnr": 29.85,
+  "std": 2.44,
+  "random": 29.87,
+  "score_top1": 30.28,
+  "oracle_top1": 32.25,
+  "r2": 0.11,
+  "features": [
+    {
+      "feat": "LL_dist",
+      "spearman_all": -0.024,
+      "kendall_within_secret": -0.099
+    },
+    {
+      "feat": "mid_energy",
+      "spearman_all": 0.097,
+      "kendall_within_secret": 0.13
+    },
+    {
+      "feat": "HH_energy",
+      "spearman_all": -0.359,
+      "kendall_within_secret": -0.508
+    },
+    {
+      "feat": "edge",
+      "spearman_all": -0.342,
+      "kendall_within_secret": -0.471
+    },
+    {
+      "feat": "color_dist",
+      "spearman_all": 0.178,
+      "kendall_within_secret": 0.066
+    },
+    {
+      "feat": "hf_ratio",
+      "spearman_all": 0.052,
+      "kendall_within_secret": 0.187
+    }
+  ],
+  "gain_vs_random": 0.41
+}

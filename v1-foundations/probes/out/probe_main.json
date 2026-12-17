@@ -1,0 +1,158 @@
+{
+  "baseline": {
+    "psnr_stego_cover": 19.83,
+    "psnr_secret": 24.69
+  },
+  "perturbation_sweep": [
+    {
+      "sigma_255": 0.5,
+      "stego_psnr": 19.82,
+      "secret_psnr": 24.7,
+      "d_stego": 0.0,
+      "d_secret": -0.01,
+      "gain": -3.29
+    },
+    {
+      "sigma_255": 1,
+      "stego_psnr": 19.82,
+      "secret_psnr": 24.7,
+      "d_stego": 0.01,
+      "d_secret": -0.01,
+      "gain": -1.29
+    },
+    {
+      "sigma_255": 2,
+      "stego_psnr": 19.8,
+      "secret_psnr": 24.27,
+      "d_stego": 0.02,
+      "d_secret": 0.42,
+      "gain": 18.45
+    },
+    {
+      "sigma_255": 4,
+      "stego_psnr": 19.73,
+      "secret_psnr": 22.96,
+      "d_stego": 0.09,
+      "d_secret": 1.73,
+      "gain": 18.77
+    },
+    {
+      "sigma_255": 8,
+      "stego_psnr": 19.47,
+      "secret_psnr": 19.85,
+      "d_stego": 0.36,
+      "d_secret": 4.84,
+      "gain": 13.48
+    },
+    {
+      "sigma_255": 16,
+      "stego_psnr": 18.56,
+      "secret_psnr": 15.38,
+      "d_stego": 1.26,
+      "d_secret": 9.31,
+      "gain": 7.36
+    }
+  ],
+  "band_sensitivity": {
+    "LL": {
+      "stego_psnr": 19.74,
+      "secret_psnr": 23.81,
+      "d_secret": 0.88
+    },
+    "LH": {
+      "stego_psnr": 19.74,
+      "secret_psnr": 21.64,
+      "d_secret": 3.05
+    },
+    "HL": {
+      "stego_psnr": 19.73,
+      "secret_psnr": 22.69,
+      "d_secret": 2.0
+    },
+    "HH": {
+      "stego_psnr": 19.73,
+      "secret_psnr": 24.21,
+      "d_secret": 0.48
+    }
+  },
+  "operator_transfer": {
+    "gauss3": {
+      "stego_psnr": 20.03,
+      "secret_psnr": 7.16,
+      "d_stego": 0.2,
+      "d_secret": -17.53
+    },
+    "gauss5": {
+      "stego_psnr": 19.85,
+      "secret_psnr": 7.14,
+      "d_stego": 0.03,
+      "d_secret": -17.55
+    },
+    "sharpen": {
+      "stego_psnr": 14.08,
+      "secret_psnr": 10.46,
+      "d_stego": -5.74,
+      "d_secret": -14.23
+    },
+    "downup2": {
+      "stego_psnr": 20.37,
+      "secret_psnr": 7.07,
+      "d_stego": 0.54,
+      "d_secret": -17.62
+    },
+    "downup4": {
+      "stego_psnr": 20.2,
+      "secret_psnr": 7.09,
+      "d_stego": 0.37,
+      "d_secret": -17.6
+    },
+    "quant32": {
+      "stego_psnr": 19.79,
+      "secret_psnr": 23.83,
+      "d_stego": -0.03,
+      "d_secret": -0.86
+    }
+  },
+  "cover_conditioning": {
+    "random": {
+      "idx": [
+        4,
+        10,
+        9,
+        5
+      ],
+      "psnr_stego_cover": 20.47,
+      "psnr_secret": 24.07
+    },
+    "struct": {
+      "idx": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "psnr_stego_cover": 21.88,
+      "psnr_secret": 24.31
+    },
+    "high_hf": {
+      "idx": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "psnr_stego_cover": 18.49,
+      "psnr_secret": 24.2
+    },
+    "low_hf": {
+      "idx": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "psnr_stego_cover": 20.83,
+      "psnr_secret": 24.71
+    }
+  }
+}

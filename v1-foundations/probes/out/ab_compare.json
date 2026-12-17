@@ -1,0 +1,164 @@
+{
+  "base": {
+    "baseline": {
+      "stego": 19.83,
+      "secret": 24.76
+    },
+    "sweep": [
+      {
+        "sigma": 2,
+        "d_stego": 0.022,
+        "d_secret": 0.66,
+        "gain": 29.5
+      },
+      {
+        "sigma": 4,
+        "d_stego": 0.096,
+        "d_secret": 1.86,
+        "gain": 19.3
+      },
+      {
+        "sigma": 8,
+        "d_stego": 0.356,
+        "d_secret": 5.04,
+        "gain": 14.2
+      }
+    ],
+    "transfer": {
+      "noise20": {
+        "degraded_psnr": 22.74,
+        "stego": 19.25,
+        "before": 21.7,
+        "ops": {
+          "median3": {
+            "after": 5.53,
+            "delta": -16.17
+          },
+          "gauss3": {
+            "after": 7.14,
+            "delta": -14.56
+          },
+          "gauss5": {
+            "after": 7.12,
+            "delta": -14.58
+          }
+        }
+      },
+      "blur3": {
+        "degraded_psnr": 28.31,
+        "stego": 20.06,
+        "before": 23.17,
+        "ops": {
+          "unsharp05": {
+            "after": 17.13,
+            "delta": -6.04
+          },
+          "unsharp10": {
+            "after": 14.08,
+            "delta": -9.09
+          }
+        }
+      },
+      "down2": {
+        "degraded_psnr": 28.62,
+        "stego": 19.99,
+        "before": 23.4,
+        "ops": {
+          "unsharp05": {
+            "after": 17.11,
+            "delta": -6.28
+          },
+          "unsharp10": {
+            "after": 14.06,
+            "delta": -9.34
+          },
+          "downup2": {
+            "after": 7.06,
+            "delta": -16.34
+          }
+        }
+      }
+    }
+  },
+  "robust": {
+    "baseline": {
+      "stego": 17.99,
+      "secret": 23.41
+    },
+    "sweep": [
+      {
+        "sigma": 2,
+        "d_stego": 0.015,
+        "d_secret": 0.17,
+        "gain": 10.9
+      },
+      {
+        "sigma": 4,
+        "d_stego": 0.063,
+        "d_secret": 0.57,
+        "gain": 9.0
+      },
+      {
+        "sigma": 8,
+        "d_stego": 0.236,
+        "d_secret": 1.79,
+        "gain": 7.6
+      }
+    ],
+    "transfer": {
+      "noise20": {
+        "degraded_psnr": 22.74,
+        "stego": 17.58,
+        "before": 20.95,
+        "ops": {
+          "median3": {
+            "after": 14.79,
+            "delta": -6.16
+          },
+          "gauss3": {
+            "after": 15.34,
+            "delta": -5.61
+          },
+          "gauss5": {
+            "after": 15.19,
+            "delta": -5.76
+          }
+        }
+      },
+      "blur3": {
+        "degraded_psnr": 28.31,
+        "stego": 18.24,
+        "before": 22.21,
+        "ops": {
+          "unsharp05": {
+            "after": 21.31,
+            "delta": -0.9
+          },
+          "unsharp10": {
+            "after": 19.29,
+            "delta": -2.92
+          }
+        }
+      },
+      "down2": {
+        "degraded_psnr": 28.62,
+        "stego": 18.13,
+        "before": 22.33,
+        "ops": {
+          "unsharp05": {
+            "after": 21.19,
+            "delta": -1.14
+          },
+          "unsharp10": {
+            "after": 19.12,
+            "delta": -3.21
+          },
+          "downup2": {
+            "after": 15.16,
+            "delta": -7.17
+          }
+        }
+      }
+    }
+  }
+}

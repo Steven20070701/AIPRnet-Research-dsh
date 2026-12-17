@@ -1,0 +1,55 @@
+{
+  "DIV2K_train_HR": {
+    "n_total": 800,
+    "n_sampled": 150,
+    "w_min": 1116,
+    "w_med": 2040,
+    "w_max": 2040,
+    "h_min": 936,
+    "h_med": 1356,
+    "h_max": 2040,
+    "modes": {
+      "RGB": 150
+    }
+  },
+  "DIV2K_valid_HR": {
+    "n_total": 100,
+    "n_sampled": 100,
+    "w_min": 1356,
+    "w_med": 2040,
+    "w_max": 2040,
+    "h_min": 816,
+    "h_med": 1356,
+    "h_max": 2040,
+    "modes": {
+      "RGB": 100
+    }
+  },
+  "COCO_valid": {
+    "n_total": 5000,
+    "n_sampled": 150,
+    "w_min": 299,
+    "w_med": 640,
+    "w_max": 640,
+    "h_min": 319,
+    "h_med": 480,
+    "h_max": 640,
+    "modes": {
+      "RGB": 149,
+      "L": 1
+    }
+  },
+  "ImageNet_train": {
+    "n_total": 8000,
+    "n_sampled": 150,
+    "w_min": 600,
+    "w_med": 1022,
+    "w_max": 2388,
+    "h_min": 375,
+    "h_med": 896,
+    "h_max": 1950,
+    "modes": {
+      "RGB": 150
+    }
+  }
+}

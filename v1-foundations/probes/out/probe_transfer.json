@@ -1,0 +1,55 @@
+{
+  "noise20": {
+    "degraded_secret_psnr": 22.74,
+    "stego_psnr": 19.25,
+    "recovered_before": 21.7,
+    "ops": {
+      "median3": {
+        "recovered_after": 5.53,
+        "delta": -16.17
+      },
+      "gauss3": {
+        "recovered_after": 7.14,
+        "delta": -14.56
+      },
+      "gauss5": {
+        "recovered_after": 7.12,
+        "delta": -14.58
+      }
+    }
+  },
+  "blur3": {
+    "degraded_secret_psnr": 28.31,
+    "stego_psnr": 20.06,
+    "recovered_before": 23.17,
+    "ops": {
+      "unsharp0.5": {
+        "recovered_after": 17.13,
+        "delta": -6.04
+      },
+      "unsharp1.0": {
+        "recovered_after": 14.08,
+        "delta": -9.09
+      }
+    }
+  },
+  "down2": {
+    "degraded_secret_psnr": 28.62,
+    "stego_psnr": 19.99,
+    "recovered_before": 23.4,
+    "ops": {
+      "unsharp0.5": {
+        "recovered_after": 17.11,
+        "delta": -6.28
+      },
+      "unsharp1.0": {
+        "recovered_after": 14.06,
+        "delta": -9.34
+      },
+      "downup2": {
+        "recovered_after": 7.06,
+        "delta": -16.34
+      }
+    }
+  }
+}

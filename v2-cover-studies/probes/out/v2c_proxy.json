@@ -1,0 +1,11 @@
+{
+  "mean_identity": 20.14,
+  "mean_proxy": 20.69,
+  "mean_true": 21.07,
+  "tau_identity_true": 0.664,
+  "tau_proxy_true": 0.79,
+  "trial16_identity": 22.1,
+  "trial16_proxy": 22.17,
+  "trial16_oracle": 22.31,
+  "random_true": 21.07
+}
