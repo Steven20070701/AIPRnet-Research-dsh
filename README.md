@@ -3,6 +3,8 @@
 > 隐写域隐私保护图像复原（Privacy-Preserving Image Restoration in Steganographic Domain）研究仓库
 > 目标：在 AIRPNet（TPAMI 2026）基础上做出可投 TPAMI 的后续工作
 
+> 本仓库是独立研究快照（按版本沉淀）；已按 CFR-Diff 的目录与命名规范并入主项目：[gitee.com/luoluohi/cfr-diff](https://gitee.com/luoluohi/cfr-diff)（`CFR-Diff/docs/cover_selection.md`、`CFR-Diff/probes/`）。
+
 本仓库以**版本快照**的方式沉淀每次阶段性成果。每个版本目录自包含 `docs/`（结论报告）、`code/`（可复用模块）、`probes/`（实验脚本与 `out/` 结果）。
 
 ---
